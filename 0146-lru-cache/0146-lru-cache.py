@@ -13,22 +13,19 @@ class LRUCache:
         self.size = capacity
 
     def moveFront(self, node):
-        if not self.head:
-            self.head = self.tail = node
+        if not self.head or node == self.head:
             return
         
-        if node == self.head:
-            return
+        if self.tail == node:
+            self.tail = self.tail.prev
+        # swap before and after pointers
+        if node.next:
+            node.next.prev = node.prev
 
         if node.prev:
             node.prev.next = node.next
 
-        if node.next:
-            node.next.prev = node.prev
-
-        if node == self.tail:
-            self.tail = node.prev
-
+        # Swap with head
         node.next = self.head
         node.prev = None
         self.head.prev = node
