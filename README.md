@@ -130,6 +130,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [2392-build-a-matrix-with-conditions](https://github.com/JuanCavallin/neetcode-submissions/tree/main/2392-build-a-matrix-with-conditions/) | Hard |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/JuanCavallin/neetcode-submissions/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 | [2762-continuous-subarrays](https://github.com/JuanCavallin/neetcode-submissions/tree/main/2762-continuous-subarrays/) | Medium |
+| [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/JuanCavallin/neetcode-submissions/tree/main/3342-find-minimum-time-to-reach-last-room-ii/) | Medium |
 | [3387-maximize-amount-after-two-days-of-conversions](https://github.com/JuanCavallin/neetcode-submissions/tree/main/3387-maximize-amount-after-two-days-of-conversions/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
@@ -237,6 +238,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0864-shortest-path-to-get-all-keys](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0864-shortest-path-to-get-all-keys/) | Hard |
 | [1631-path-with-minimum-effort](https://github.com/JuanCavallin/neetcode-submissions/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2392-build-a-matrix-with-conditions](https://github.com/JuanCavallin/neetcode-submissions/tree/main/2392-build-a-matrix-with-conditions/) | Hard |
+| [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/JuanCavallin/neetcode-submissions/tree/main/3342-find-minimum-time-to-reach-last-room-ii/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -274,6 +276,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0787-cheapest-flights-within-k-stops](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/JuanCavallin/neetcode-submissions/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
 | [2392-build-a-matrix-with-conditions](https://github.com/JuanCavallin/neetcode-submissions/tree/main/2392-build-a-matrix-with-conditions/) | Hard |
+| [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/JuanCavallin/neetcode-submissions/tree/main/3342-find-minimum-time-to-reach-last-room-ii/) | Medium |
 | [3387-maximize-amount-after-two-days-of-conversions](https://github.com/JuanCavallin/neetcode-submissions/tree/main/3387-maximize-amount-after-two-days-of-conversions/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -282,11 +285,13 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/JuanCavallin/neetcode-submissions/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/JuanCavallin/neetcode-submissions/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2762-continuous-subarrays](https://github.com/JuanCavallin/neetcode-submissions/tree/main/2762-continuous-subarrays/) | Medium |
+| [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/JuanCavallin/neetcode-submissions/tree/main/3342-find-minimum-time-to-reach-last-room-ii/) | Medium |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0399-evaluate-division](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0399-evaluate-division/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
+| [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/JuanCavallin/neetcode-submissions/tree/main/3342-find-minimum-time-to-reach-last-room-ii/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
