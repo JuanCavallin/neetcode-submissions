@@ -112,6 +112,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0209-minimum-size-subarray-sum](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0289-game-of-life](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0289-game-of-life/) | Medium |
+| [0399-evaluate-division](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0399-evaluate-division/) | Medium |
 | [0498-diagonal-traverse](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0498-diagonal-traverse/) | Medium |
 | [0622-design-circular-queue](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0622-design-circular-queue/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0713-subarray-product-less-than-k/) | Medium |
@@ -149,6 +150,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0008-string-to-integer-atoi](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0049-group-anagrams](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0049-group-anagrams/) | Medium |
 | [0126-word-ladder-ii](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0126-word-ladder-ii/) | Hard |
+| [0399-evaluate-division](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0399-evaluate-division/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0981-time-based-key-value-store/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -187,6 +189,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0126-word-ladder-ii](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0126-word-ladder-ii/) | Hard |
 | [0210-course-schedule-ii](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0310-minimum-height-trees](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0310-minimum-height-trees/) | Medium |
+| [0399-evaluate-division](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0399-evaluate-division/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0864-shortest-path-to-get-all-keys](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0864-shortest-path-to-get-all-keys/) | Hard |
 | [1376-time-needed-to-inform-all-employees](https://github.com/JuanCavallin/neetcode-submissions/tree/main/1376-time-needed-to-inform-all-employees/) | Medium |
@@ -251,6 +254,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | ------- | ------- |
 | [0210-course-schedule-ii](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0310-minimum-height-trees](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0310-minimum-height-trees/) | Medium |
+| [0399-evaluate-division](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0399-evaluate-division/) | Medium |
 | [0687-longest-univalue-path](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0687-longest-univalue-path/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1376-time-needed-to-inform-all-employees](https://github.com/JuanCavallin/neetcode-submissions/tree/main/1376-time-needed-to-inform-all-employees/) | Medium |
@@ -262,6 +266,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | ------- | ------- |
 | [0210-course-schedule-ii](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0310-minimum-height-trees](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0310-minimum-height-trees/) | Medium |
+| [0399-evaluate-division](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0399-evaluate-division/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/JuanCavallin/neetcode-submissions/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
 | [2392-build-a-matrix-with-conditions](https://github.com/JuanCavallin/neetcode-submissions/tree/main/2392-build-a-matrix-with-conditions/) | Hard |
@@ -275,6 +280,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0399-evaluate-division](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0399-evaluate-division/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -296,6 +302,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0399-evaluate-division](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0399-evaluate-division/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/JuanCavallin/neetcode-submissions/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
@@ -353,4 +360,12 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+## Bellman–Ford Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0399-evaluate-division/) | Medium |
+## Floyd–Warshall Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/JuanCavallin/neetcode-submissions/tree/main/0399-evaluate-division/) | Medium |
 <!---LeetCode Topics End-->
