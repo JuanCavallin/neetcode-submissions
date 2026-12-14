@@ -1,33 +1,28 @@
-from collections import defaultdict
 class Solution:
     def findOrder(self, numCourses: int, prerequisites: list[list[int]]) -> list[int]:
-        graph = defaultdict(list)
-        for a, b in prerequisites:
-            graph[a].append(b)
-
         result = []
-        visited = set()
+        graph = {i: set() for i in range(numCourses)}
+        for a, b in prerequisites:
+            graph[a].add(b)
+        
         path = set()
 
-        def dfs(root):
-            if root in path:
+        def dfs(start):
+            if start in path:
                 return False
-
-            if root in visited:
+            if start not in graph:
                 return True
-            path.add(root)
-
-            for neighbor in graph[root]:
+            path.add(start)
+            for neighbor in graph[start]:
                 if not dfs(neighbor):
                     return False
+            del graph[start]
+            path.remove(start)
+            result.append(start)
+            return True 
 
-            path.remove(root)
-            visited.add(root)
-            result.append(root)
-            return True
-
-        for course in range(numCourses):
-            if not dfs(course):
+        for i in range(numCourses):
+            if not dfs(i):
                 return []
-
+        
         return result
